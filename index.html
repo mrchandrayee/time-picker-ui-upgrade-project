@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Time Picker UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <h1>TIME PICKER UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="basic-section">
+      <h2>BASIC TIME PICKER</h2>
+      <div class="basic-card">
+        <label for="basic-time">Select Time</label>
+        <input id="basic-time" type="time" value="01:00" aria-label="Select time">
+      </div>
+    </section>
+
+    <section class="premium-section">
+      <h2>PREMIUM TIME PICKER</h2>
+      <div class="premium-card" id="premium-picker">
+        <label for="picker-input">Select Time</label>
+        <button class="picker-input" id="picker-input" type="button" aria-haspopup="dialog" aria-expanded="false">
+          <i class="fa-regular fa-clock clock-icon"></i>
+          <span class="time-value" id="time-value">01 : 00</span>
+          <span class="period-badge" id="period-badge">AM</span>
+        </button>
+
+        <div class="dropdown" id="dropdown" role="dialog" aria-label="Choose a time" hidden>
+          <div class="mode-tabs">
+            <button type="button" class="mode-btn active" id="time-mode"><i class="fa-regular fa-clock"></i> Time</button>
+            <button type="button" class="mode-btn" id="now-mode"><i class="fa-solid fa-bolt"></i> Now</button>
+          </div>
+
+          <div class="wheel-area" id="wheel-area">
+            <div class="wheel-column">
+              <div class="wheel" id="hour-wheel" tabindex="0" aria-label="Select hour"></div>
+            </div>
+            <span class="wheel-separator">:</span>
+            <div class="wheel-column">
+              <div class="wheel" id="minute-wheel" tabindex="0" aria-label="Select minute"></div>
+            </div>
+            <div class="period-toggle" id="period-toggle" aria-label="Select AM or PM">
+              <button type="button" class="period-btn active" data-period="AM">AM</button>
+              <button type="button" class="period-btn" data-period="PM">PM</button>
+            </div>
+          </div>
+
+          <div class="dropdown-footer">
+            <button type="button" class="cancel-btn" id="cancel-btn">Cancel</button>
+            <button type="button" class="done-btn" id="done-btn">Done</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>Follow For More UI Inspiration 🚀</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
